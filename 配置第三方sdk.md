@@ -47,14 +47,17 @@ MIICeAIBADANBgkqhkiG9w0BAQEFAASCAmIwggJeAgEAAoGBAN0yqPkLXlnhM+2H/57aHsYHaHXazr9p
 ****
 **坑1**
 移动端的商户私钥使用`rsa_private_key.pem(pkcs8)`，php服务端需要用到`rsa_private_key.pem`。必须保证只有一行文字。
+
 **坑2**
 移动端的支付宝公钥使用`alipay_public_key.pem`，php服务端需要用到也一样。不过，移动端的必须保证只有一行文字，而php端直接采用服务端demo提供的`alipay_public_key.pem`即可，弄成一行文字会导致isSign验证失败，因为openssl无法识别一行文字的`pem`。
+
 **坑3**
 服务端demo路径需要手动调整，例如证书路径、打印日志路径。
 
 ****
 **特别注意1**
 因为是支付宝异步通知，只能通过php的`error_log`或者官方demo本身封装的输出日志进行测试异步通知。
+
 **特别注意2**
 必须开启curl服务
 （1）使用Curl需要修改服务器中php.ini文件的设置，找到php_curl.dll去掉前面的";"即可
