@@ -60,7 +60,9 @@ MIICeAIBADANBgkqhkiG9w0BAQEFAASCAmIwggJeAgEAAoGBAN0yqPkLXlnhM+2H/57aHsYHaHXazr9p
 
 **特别注意2**
 必须开启curl服务
+
 （1）使用Curl需要修改服务器中php.ini文件的设置，找到php_curl.dll去掉前面的";"即可
+
 （2）文件夹中cacert.pem文件请务必放置到商户网站平台中（如：服务器上），并且保证其路径有效，提供的代码demo中的默认路径是当前文件夹下——getcwd().'\\cacert.pem'
 
 
