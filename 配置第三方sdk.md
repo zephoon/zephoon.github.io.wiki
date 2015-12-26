@@ -1,4 +1,4 @@
-@()
+@(githubIO)[iOS]
 [toc]
 
 ##配置第三方sdk
@@ -56,9 +56,7 @@ MIICeAIBADANBgkqhkiG9w0BAQEFAASCAmIwggJeAgEAAoGBAN0yqPkLXlnhM+2H/57aHsYHaHXazr9p
 因为是支付宝异步通知，只能通过php的`error_log`或者官方demo本身封装的输出日志进行测试异步通知。
 **特别注意2**
 必须开启curl服务
-（1）使用Crul需要修改服务器中php.ini文件的设置，找到php_curl.dll去掉前面的";"即可
+（1）使用Curl需要修改服务器中php.ini文件的设置，找到php_curl.dll去掉前面的";"即可
 （2）文件夹中cacert.pem文件请务必放置到商户网站平台中（如：服务器上），并且保证其路径有效，提供的代码demo中的默认路径是当前文件夹下——getcwd().'\\cacert.pem'
-
-
 
 
