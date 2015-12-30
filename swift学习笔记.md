@@ -219,8 +219,10 @@ var intValue = Int(str)
 * fallthrough
 * return 
 * throw
+
 ######continue(loop)
 "I am done with the current loop iteration" without leaving the loop altogether.
+
 ######break(switch,loop)
 ends excutions of an entire control flow statement immediately.
 
