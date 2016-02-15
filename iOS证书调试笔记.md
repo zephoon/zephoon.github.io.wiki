@@ -14,9 +14,11 @@ iOS证书调试笔记
 
 
 >**解决方法**: 
-(1).安装下载苹果官方提供的**[新系统证书](https://developer.apple.com/certificationauthority/AppleWWDRCA.cer)**
-(2).进入**钥匙串**，选择菜单栏的**显示**---**显示已过期证书**
-(3).在**钥匙串**---（登录和系统选项中查看），**删除**已过期的**Apple WorldWide Developer Relations CertXXXXXXX**
+>(1).安装下载苹果官方提供的**[新系统证书](https://developer.apple.com/certificationauthority/AppleWWDRCA.cer)**
+
+>(2).进入**钥匙串**，选择菜单栏的**显示**---**显示已过期证书**
+
+>(3).在**钥匙串**---（登录和系统选项中查看），**删除**已过期的**Apple WorldWide Developer Relations CertXXXXXXX**
 (*不一定（登录和系统）都有此证书*)
 
 ---
