@@ -31,7 +31,7 @@ cat ~/.ssh/id_rsa.pub | pbcopy
 title: write in your own
 content:`ssh-rsa` ,which we can get in this command line `cat ~/.ssh/id_rsa.pub | pbcopy` 
 ```
-ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC/oZto3mup1SOf3qKUfC8MKodNyWHJj4fVyt6yweeY+2AQ1foKvYMT9BINWyNerChHoPpW/ui/L9j24pRg16xvIml4KwbiixiLgRM9WyzyQZ62x2bP6cr5n1kk0oo6/4WNq/fEA91tqN6qgGTkoeqUjJDL534EujPmZYHqD2hDF7sY/q2RbUb2vKN4O9lWOcgIAIx9vTg+vLUKeeRLTogzJ6NzIhWszI+FhaIDVFBluT17GKU/62zqOpFfSDYn7aO+r9hKLXhrwOpQDW5NtyeO219D+Tj/aoIpTmMYmuhPJg20cfTtTwAFdFs1I3RPQBCO41KRyr4LcjUAlaJ9pmBd zephoony#gmail.com
+ssh-rsa 
 ```
 4.
 connect the github
