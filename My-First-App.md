@@ -16,6 +16,6 @@ XCode8之后
 `Active Compilation Conditions`
 Debug，添加`DEBUG`，不加`-D`
 
-`#if DEBUG
-#else
-#endif`
+`#if DEBUG`
+`#else`
+`#endif`
