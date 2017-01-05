@@ -19,3 +19,26 @@ Debug，添加`DEBUG`，不加`-D`
 `#if DEBUG`
 `#else`
 `#endif`
+
+
+ 2. ATS配置
+
+load an except HTTP URL with App Transport Security enabled in iOS 9
+
+`<key>NSAppTransportSecurity</key>`
+`	<dict>`
+`		<key>NSAllowsArbitraryLoads</key>`
+`		<false/>`
+`		<key>NSExceptionDomains</key>`
+`		<dict>`
+`			<key><!-your domain-!></key>`
+`			<dict>`
+`                <key>NSIncludesSubdomains</key>`
+`                <true/>`
+`                <key>NSExceptionAllowsInsecureHTTPLoads</key>`
+`                <true/>`
+`                <key>NSExceptionRequiresForwardSecrecy</key>`
+`                <true/>`
+`			</dict>`
+`		</dict>`
+`	</dict>`
